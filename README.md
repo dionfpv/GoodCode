@@ -1,4 +1,4 @@
-# GoodCode
+![GoodCode](./goodcode-banner.svg)
 
 **GoodCode is flight controller firmware for FPV freestyle, with a focus on Juicy and Sbang. Both styles call for precise stick tracking through flowing combinations and a predictable stop after a sharp reversal.**
 
