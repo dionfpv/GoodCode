@@ -21,7 +21,7 @@ GoodCode is built for fully manual Acro flight, with AirMode off, direct stick i
 | Component | Specification | Details |
 |---|---|---|
 | **Microcontroller** | **STM32H743 · 480 MHz** | Arm Cortex-M7 core |
-| Gyro | ICM-42688-P or IIM-42652 · 32 kHz ODR | One XYZ sample every 31.25 µs |
+| Gyro | ICM-42688-P or IIM-42652 · 32&nbsp;kHz&nbsp;ODR | One XYZ sample every 31.25 µs |
 | Gyro SPI read | 24 MHz SPI clock | One command byte and six data bytes take 2.33 µs on the wire |
 | G1 and G2 gyro filters | 32 kHz | Both stages update with every gyro sample |
 | D1 and D2 filters | D1 at 32 kHz, D2 at 8 kHz with D32 enabled | With D32 off, both stages run at 8 kHz |
